@@ -71,4 +71,4 @@ Help is welcome: [CONTRIBUTING.md](CONTRIBUTING.md) says how to run the tests, h
 
 ## License
 
-Copyright © 2026 Ziad Ahmed. Nova is free software under the MIT License: see [LICENSE](LICENSE). It runs on Anthropic's Claude Agent SDK, which this license doesn't cover: its use is subject to Anthropic's terms.
+Copyright © 2026 Ziad Guda. Nova is free software under the MIT License: see [LICENSE](LICENSE). It runs on Anthropic's Claude Agent SDK, which this license doesn't cover: its use is subject to Anthropic's terms.
