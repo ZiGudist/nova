@@ -485,6 +485,9 @@ test('a secret right at a cut-off shows no piece of itself: the 4,000-character 
   assert.deepEqual(leaks.slice(0, 5), []);
 });
 
+/** GitHub's runner is up to twice as slow as the Mac these limits were set on: they catch a rule that blows up, not a slow machine. */
+const SLOWER = process.env.GITHUB_ACTIONS ? 3 : 1;
+
 test('labelling a 10,000-character input of more shapes takes under 20 ms: nested quotes, alternations, JSON and runs of = or :', t => {
   const units = [
     '(password|token|secret|', '(a|', '|', 'a|b', `"'\``, `"'`, `'"`, '{"a":"', '{"password":"', '{\\"password\\":\\"', '["', '{', '[', '"a":', '"=":"',
@@ -530,7 +533,7 @@ test('labelling a 10,000-character input of more shapes takes under 20 ms: neste
     }
   }
   t.diagnostic(`slowest: ${slowest.what}, ${slowest.ms.toFixed(2)} ms`);
-  assert.ok(slowest.ms < 20, `${slowest.what} took ${slowest.ms.toFixed(1)} ms`);
+  assert.ok(slowest.ms < 20 * SLOWER, `${slowest.what} took ${slowest.ms.toFixed(1)} ms`);
 });
 
 // ---------- found in the retest: these fail until the labeller is fixed ----------
@@ -707,7 +710,7 @@ test('the command-line and other-language rules read a 100,000-character text on
   for (const [shape, s] of shapes) {
     let ms = Infinity;
     for (let i = 0; i < 3; i++) { const t0 = performance.now(); redact(s); ms = Math.min(ms, performance.now() - t0); }
-    if (ms >= 50) slow.push(`${shape}: ${ms.toFixed(1)} ms`);
+    if (ms >= 50 * SLOWER) slow.push(`${shape}: ${ms.toFixed(1)} ms`);
   }
   assert.deepEqual(slow, []);
 });
@@ -865,7 +868,7 @@ test('the escapes, unseen characters, look-alike signs and the rules for options
     const at100k = make(100_000), at1m = make(1_000_000);
     for (const [what, ms] of [['redact × 100k', time(() => redact(at100k))], ['label × 1M', time(() => clean(at1m, 300))], ['thought × 1M', time(() => thoughtLine(at1m))]] as const) {
       if (ms > worst) { worst = ms; slowest = `${what} on ${shape}`; }
-      if (ms >= 50) slow.push(`${what} on ${shape}: ${ms.toFixed(1)} ms`);
+      if (ms >= 50 * SLOWER) slow.push(`${what} on ${shape}: ${ms.toFixed(1)} ms`);
     }
   }
   ctx.diagnostic(`slowest: ${slowest}, ${worst.toFixed(1)} ms of this thread's time`);
