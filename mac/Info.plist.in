@@ -13,7 +13,7 @@
   <key>LSMinimumSystemVersion</key><string>14.0</string>
   <key>LSApplicationCategoryType</key><string>public.app-category.developer-tools</string>
   <key>NSHighResolutionCapable</key><true/>
-  <key>NSHumanReadableCopyright</key><string>Copyright © 2026 Ziad Ahmed. Licensed under the MIT License.</string>
+  <key>NSHumanReadableCopyright</key><string>Copyright © 2026 Ziad Guda. Licensed under the MIT License.</string>
   <!-- Hold to talk: the dashboard records what you say and Nova turns it into your words. -->
   <key>NSMicrophoneUsageDescription</key><string>Hold to talk: Nova hears what you say and puts your words into the box for you to send.</string>
   <key>NSAppTransportSecurity</key>

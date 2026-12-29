@@ -6,22 +6,22 @@
       "reason": "The internal stored value of the owner's role (src/mailbox.ts OWNER): renaming it needs a database migration, which another objective does. Only this lower-case whole word."
     },
     {
-      "value": "\"author\": \"Ziad Ahmed\"",
+      "value": "\"author\": \"Ziad Guda\"",
       "file": "package.json",
       "reason": "The holder a license needs."
     },
     {
-      "value": "Copyright (c) 2026 Ziad Ahmed",
+      "value": "Copyright (c) 2026 Ziad Guda",
       "file": "LICENSE",
       "reason": "The holder a license needs. The MIT License's own line."
     },
     {
-      "value": "Copyright © 2026 Ziad Ahmed",
+      "value": "Copyright © 2026 Ziad Guda",
       "file": "README.md",
       "reason": "The holder a license needs. The copyright line."
     },
     {
-      "value": "Copyright © 2026 Ziad Ahmed",
+      "value": "Copyright © 2026 Ziad Guda",
       "file": "mac/Info.plist.in",
       "reason": "The holder a license needs. The app's copyright."
     },
