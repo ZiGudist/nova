@@ -1,0 +1,147 @@
+{
+  "about": "The exact values tools/leak-scan.mjs lets stay in the public tree, each as a whole token, each with its reason. No entry is a pattern, and none skips a file. An entry with a file holds only in that file. A live config's value that an entry with no file names exactly makes no term. Changing this file waits for the owner's merge (src/improve.ts PROTECTED).",
+  "entries": [
+    {
+      "value": "ziad",
+      "reason": "The internal stored value of the owner's role (src/mailbox.ts OWNER): renaming it needs a database migration, which another objective does. Only this lower-case whole word."
+    },
+    {
+      "value": "\"author\": \"Ziad Ahmed\"",
+      "file": "package.json",
+      "reason": "The holder a license needs."
+    },
+    {
+      "value": "Copyright (c) 2026 Ziad Ahmed",
+      "file": "LICENSE",
+      "reason": "The holder a license needs. The MIT License's own line."
+    },
+    {
+      "value": "Copyright © 2026 Ziad Ahmed",
+      "file": "README.md",
+      "reason": "The holder a license needs. The copyright line."
+    },
+    {
+      "value": "Copyright © 2026 Ziad Ahmed",
+      "file": "mac/Info.plist.in",
+      "reason": "The holder a license needs. The app's copyright."
+    },
+    {
+      "value": "com.ziadabdelsalam.nova",
+      "file": "mac/Info.plist.in",
+      "reason": "The app's bundle id, from the public GitHub login: macOS keeps the app's permissions by it."
+    },
+    {
+      "value": "ZiGudist/nova",
+      "file": "src/releases.ts",
+      "reason": "DEFAULT_REPO: where a Nova with no project of its own updates from. The GitHub login is public."
+    },
+    {
+      "value": "ZiGudist/nova",
+      "reason": "This repository's own public name, in any file: the README, CI and docs must name it, and once it is home the live config's repo makes it a term. The whole token only, so a longer name stays a hit."
+    },
+    {
+      "value": "/Users/z",
+      "reason": "An invented home folder in tests and examples."
+    },
+    {
+      "value": "/Users/sam",
+      "reason": "An invented home folder in tests and examples."
+    },
+    {
+      "value": "/Users/someone",
+      "reason": "An invented home folder in tests and examples."
+    },
+    {
+      "value": "/Users/owner",
+      "reason": "An invented home folder in tests and examples."
+    },
+    {
+      "value": "/Users/Sam.Lee",
+      "reason": "An invented home folder in tests and examples. A name with a capital and a dot, for the login tests."
+    },
+    {
+      "value": "mac.tail1234.ts.net",
+      "reason": "The invented tailnet host in tests and examples."
+    },
+    {
+      "value": "Mac.Tail1234.ts.net",
+      "reason": "The invented tailnet host in tests and examples. Host headers arrive in any case."
+    },
+    {
+      "value": "MAC.TAIL1234.TS.NET",
+      "reason": "The invented tailnet host in tests and examples. Host headers arrive in any case."
+    },
+    {
+      "value": "mac.ts.net",
+      "reason": "The invented tailnet host in tests and examples. A short form the config tests use."
+    },
+    {
+      "value": "Mac.TS.net",
+      "reason": "The invented tailnet host in tests and examples. A short form the config tests use."
+    },
+    {
+      "value": "git@github.com",
+      "reason": "GitHub's SSH user in a remote's URL: no person's address."
+    },
+    {
+      "value": "hunter2@db.internal",
+      "reason": "An invented password and host in a comment on redaction."
+    },
+    {
+      "value": "hunter2xyz@db.internal",
+      "reason": "An invented password and host in a redaction test."
+    },
+    {
+      "value": "Pa55w0rdLong@db.internal",
+      "reason": "An invented password and host in a redaction test."
+    },
+    {
+      "value": "\\bziad\\b",
+      "file": "test/event-log.test.ts",
+      "reason": "A test's pattern for that stored value."
+    }
+  ],
+  "ordinary": {
+    "reason": "Everyday words, and the program's own name. A config value that is one of these as a whole word is no term, and words that are all of these are the name only as written or joined up. A term file's lines are never skipped.",
+    "words": [
+      "nova",
+      "code",
+      "personal",
+      "the",
+      "work"
+    ]
+  },
+  "fakeKeys": {
+    "reason": "The made-up keys the redaction tests redact, each by the sha256 of its whole token, so this file holds no key shape. They hold only under test/: the same value anywhere else, or a value with one more character, is a leak.",
+    "sha256": [
+      "03aafb028d538b06c4341bf8cf2a692a3c6d1f36e34e0e0b376f407c6117a246",
+      "048e813ec5ffacd5fadb2647ad5087f3b51f69f00a0eb31008bec2093cc1dfea",
+      "177a5b6946375435e2955b36a581f51fb9ae69fe37703bdb3de0e10520577346",
+      "1a5d44a2dca19669d72edf4c4f1c27c4c1ca4b4408fbb17f6ce4ad452d78ddb3",
+      "213cc59930ff7af681fe7922ee708920241c206d19170e8103108b38bbd2d27e",
+      "2c975580f00e5130cb4bf306d739321946a897cd8940d75da0908ea8159f929d",
+      "437f669363206f48880a6e8ae1c5a1147200e40153d01324b89e619136ca909d",
+      "457643f44d19aed85fd756aa50cc0cd6b57376d4e8f5a72f9f85972a522002a3",
+      "477d37cfc1dac8270a85900c249b9608bc5f496756095b542ecd54143f5e0d15",
+      "521b72b46856a110ea694dbab7ec0c370dcfb4b01144764eb6a05b0dba2b17b2",
+      "620e24b631970fdc64de36b73f4ce2206a2e3fe2d040e02f2d0d7d88fdc198b8",
+      "7480af13c9fe7476efd7899ee4a896c0e30972eedcf89cf181722f4f01deaa84",
+      "797c0ce414586cc8eb6929afe947c720e3e4d351dd070a6fe39f630beaab3054",
+      "79970fa754fa7b7cf31bfff4ba4536abcaaa6e1043a2fef21c572b497a6a8b88",
+      "7f047c2f1bc470c5a4a49ed17742d1dda2752263eceb9e2348497a655352aed1",
+      "8495934e336c92406dc22b5ae42f8aba76486764575335f218f2a7683cc3fc9b",
+      "8aad1491e8bc5e8a833a218e3de42a1c8d65a7c44425c6328c3cbde44aa60a69",
+      "9787577eb430f3966c1b64cb1f15b26fa3227d92ab4c71ceca9a5e49c9624979",
+      "9c284028edcb74283eea42ca17b4d659726e4a0fd2351030d798eddc67776661",
+      "9d6060e21ef8d5daec9cfe4a44b1b1bc9792246bfad28210edaaa1782a8a676a",
+      "a928368c270b9019b1712d7348a8a179d0f8ea83e7928a1cb407306aae122455",
+      "bc3ae723f57c6b9e3fd80b699fcc420f6074b0b1718039669d22631d508ac0a7",
+      "be1cea7e62d782549c1880685418eea9f0a06fd018d4b99ae2768ef8a62ee778",
+      "cc6589719cb48effb43e7b4b43e06cac0333e3bb108f722723df664e7eb94179",
+      "cf3d9ddf4d6a57e6e3a30a75f7bae6225a95214eb60f09a7fc61f0a369abf949",
+      "dc983026fd00bc2e6d9cde76fb4c17bab3bfae669d2bad592af143e002280cc6",
+      "ee1dcb8cfb04a3daf22fe48ebe14db83fdc306d0f454f6b71416a04bcc66ac58",
+      "fdf45417bc9f358ad66ddf0a97519672645b9282535b94bc30733f846c7ff0a9"
+    ]
+  }
+}

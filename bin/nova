@@ -1,0 +1,12 @@
+#!/bin/sh
+# Resolve the repo through symlinks so `nova` works from anywhere.
+SELF="$(readlink -f "$0" 2>/dev/null || echo "$0")"
+DIR="$(cd "$(dirname "$SELF")/.." && pwd)"
+# An older Node stops at the first .ts file with a stack trace, so this says it first.
+V="$(node -v 2>/dev/null)"
+case "$V" in
+  v2[4-9].*|v[3-9][0-9].*) ;;
+  "") echo "Nova needs Node 24 or later, and there is no node on your PATH." >&2; exit 1 ;;
+  *) echo "Nova needs Node 24 or later, and this is $V." >&2; exit 1 ;;
+esac
+exec node "$DIR/src/cli.ts" "$@"

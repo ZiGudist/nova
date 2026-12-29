@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 232" width="1000" height="232" role="img" aria-labelledby="t d">
+  <title id="t">How a task runs in Nova</title>
+  <desc id="d">Seven steps from left to right: you say what you want; Nova plans it with you and it waits for your Start; an expert works in its own worktree, tests first; plain code runs the checks again; a critic reads the diff and runs the app in a copy; a pull request opens with its proof; and the merge is yours. A failed check or a critic's finding goes back to the expert.</desc>
+  <style>
+    /* On a panel of its own, so it reads the same on a light page and a dark one. No outside file, font or script. */
+    :root { --panel: #0d0f16; --node: #181b26; --edge: #343a52; --text: #eef0f8; --soft: #a7adc4; --accent: #8f9bff; --glow: #272c4d; --done: #3ecf8e; --done-glow: #15352b; }
+    @media (prefers-color-scheme: light) {
+      :root { --panel: #f5f6fb; --node: #ffffff; --edge: #c8cce0; --text: #171a26; --soft: #565c73; --accent: #4a52d9; --glow: #e3e5fb; --done: #12855a; --done-glow: #d9f3e8; }
+    }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .panel { fill: var(--panel); }
+    .node { fill: var(--node); stroke: var(--edge); stroke-width: 1.5; animation: lit 14s infinite; animation-delay: calc(var(--i) * 2s); }
+    .last .node { animation-name: lit-done; }
+    .name { fill: var(--text); font-size: 16px; font-weight: 600; text-anchor: middle; }
+    .say { fill: var(--soft); font-size: 13px; text-anchor: middle; }
+    .rail { stroke: var(--edge); stroke-width: 2; }
+    .tick { fill: var(--panel); stroke: var(--edge); stroke-width: 2; }
+    .bead { fill: var(--accent); animation: travel 14s infinite both; }
+    .back { fill: none; stroke: var(--soft); stroke-width: 1.5; stroke-dasharray: 5 6; animation: march 1.4s linear infinite; }
+    .tip { fill: var(--soft); }
+    .note { fill: var(--soft); font-size: 13px; text-anchor: middle; }
+    @keyframes lit { 0%, 13% { fill: var(--glow); stroke: var(--accent); } 16%, 100% { fill: var(--node); stroke: var(--edge); } }
+    @keyframes lit-done { 0%, 13% { fill: var(--done-glow); stroke: var(--done); } 16%, 100% { fill: var(--node); stroke: var(--edge); } }
+    @keyframes travel {
+      0%, 11% { transform: translateX(0); }
+      14.28%, 25.28% { transform: translateX(138.33px); }
+      28.57%, 39.57% { transform: translateX(276.67px); }
+      42.85%, 53.85% { transform: translateX(415px); }
+      57.14%, 68.14% { transform: translateX(553.33px); }
+      71.42%, 82.42% { transform: translateX(691.67px); }
+      85.71%, 100% { transform: translateX(830px); }
+    }
+    @keyframes march { to { stroke-dashoffset: 22; } }
+    @media (prefers-reduced-motion: reduce) { .node, .bead, .back { animation: none; } }
+  </style>
+  <defs>
+    <marker id="tip" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path class="tip" d="M0 0 L8 4 L0 8 z"/></marker>
+  </defs>
+
+  <rect class="panel" width="1000" height="232" rx="16"/>
+
+  <path class="back" d="M638 66 C 638 22, 362 22, 362 62" marker-end="url(#tip)"/>
+  <text class="note" x="500" y="24">a failed check or a critic's finding goes back to the expert</text>
+
+  <g style="--i:0"><rect class="node" x="27" y="68" width="116" height="52" rx="12"/><text class="name" x="85" y="100">You</text></g>
+  <g style="--i:1"><rect class="node" x="165" y="68" width="116" height="52" rx="12"/><text class="name" x="223" y="100">Nova</text></g>
+  <g style="--i:2"><rect class="node" x="304" y="68" width="116" height="52" rx="12"/><text class="name" x="362" y="100">Expert</text></g>
+  <g style="--i:3"><rect class="node" x="442" y="68" width="116" height="52" rx="12"/><text class="name" x="500" y="100">Checks</text></g>
+  <g style="--i:4"><rect class="node" x="580" y="68" width="116" height="52" rx="12"/><text class="name" x="638" y="100">Critic</text></g>
+  <g style="--i:5"><rect class="node" x="719" y="68" width="116" height="52" rx="12"/><text class="name" x="777" y="100">Pull request</text></g>
+  <g class="last" style="--i:6"><rect class="node" x="857" y="68" width="116" height="52" rx="12"/><text class="name" x="915" y="100">Your merge</text></g>
+
+  <line class="rail" x1="85" y1="142" x2="915" y2="142"/>
+  <circle class="tick" cx="85" cy="142" r="4"/><circle class="tick" cx="223.33" cy="142" r="4"/><circle class="tick" cx="361.67" cy="142" r="4"/><circle class="tick" cx="500" cy="142" r="4"/><circle class="tick" cx="638.33" cy="142" r="4"/><circle class="tick" cx="776.67" cy="142" r="4"/><circle class="tick" cx="915" cy="142" r="4"/>
+  <circle class="bead" cx="85" cy="142" r="7"/>
+
+  <text class="say" x="85" y="176"><tspan x="85">Say what you</tspan><tspan x="85" dy="17">want, in a</tspan><tspan x="85" dy="17">chat line</tspan></text>
+  <text class="say" x="223" y="176"><tspan x="223">It plans with you,</tspan><tspan x="223" dy="17">and the work waits</tspan><tspan x="223" dy="17">for your Start</tspan></text>
+  <text class="say" x="362" y="176"><tspan x="362">Its own worktree,</tspan><tspan x="362" dy="17">tests first, then</tspan><tspan x="362" dy="17">the change</tspan></text>
+  <text class="say" x="500" y="176"><tspan x="500">Plain code runs</tspan><tspan x="500" dy="17">them again on</tspan><tspan x="500" dy="17">the commit</tspan></text>
+  <text class="say" x="638" y="176"><tspan x="638">Reads the diff,</tspan><tspan x="638" dy="17">and runs the app</tspan><tspan x="638" dy="17">in a copy</tspan></text>
+  <text class="say" x="777" y="176"><tspan x="777">Opens with proof</tspan><tspan x="777" dy="17">of each "done</tspan><tspan x="777" dy="17">when" point</tspan></text>
+  <text class="say" x="915" y="176"><tspan x="915">No agent</tspan><tspan x="915" dy="17">ever merges</tspan></text>
+</svg>

@@ -1,0 +1,43 @@
+{
+  "owner": "Sam",
+  "timeZone": "Europe/London",
+  "port": 4747,
+  "maxAgents": 8,
+  "quietHours": {
+    "start": "23:00",
+    "end": "08:00"
+  },
+  "novaAccount": "personal",
+  "accounts": {
+    "personal": {
+      "label": "Personal"
+    },
+    "work": {
+      "label": "Work",
+      "configDir": "~/.nova/accounts/work"
+    }
+  },
+  "projects": {
+    "my-app": {
+      "label": "My app",
+      "path": "~/code/my-app",
+      "repo": "your-github-name/my-app",
+      "base": "main",
+      "accounts": [
+        "personal"
+      ],
+      "setup": [
+        {
+          "cwd": ".",
+          "command": "npm ci"
+        }
+      ],
+      "requiredChecks": [
+        {
+          "cwd": ".",
+          "command": "npm test"
+        }
+      ]
+    }
+  }
+}
